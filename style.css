@@ -19,9 +19,10 @@ h1 { font-size:1.6rem; line-height:1.25; font-weight:normal; margin:.25rem 0 1.2
 video { width:100%; height:auto; background:#000; border-radius:3px; }
 footer { text-align:center; color:var(--muted); font-size:.85rem; border-top:1px solid var(--rule); padding:1.5rem 1rem 2.5rem; }
 @media (max-width:30rem) { body { font-size:17px; } }
-.accident { margin:2.5rem 0 1.5rem; padding-top:1.25rem; border-top:1px solid var(--rule); }
+.accident { margin:2rem 0 1.5rem; }
+main hr { border:0; border-top:1px solid var(--rule); margin:2rem 0; }
 .accident h2 { font-size:1.15rem; font-weight:normal; margin:0 0 .5rem; color:var(--muted); }
-.accident summary { cursor:pointer; color:var(--link); text-decoration:underline; text-underline-offset:2px; list-style:none; display:inline-block; }
+.accident summary { cursor:pointer; color:var(--link); text-decoration:underline; text-underline-offset:2px; list-style:none; display:inline-block; font-size:.95rem; }
 .accident summary::-webkit-details-marker { display:none; }
 .accident summary::after { content:" \25BE"; }
 .js .accident details[open] > summary { display:none; }
@@ -29,3 +30,4 @@ footer { text-align:center; color:var(--muted); font-size:.85rem; border-top:1px
 .accident .collapse a::after { content:" \25B4"; }
 html:not(.js) .accident .collapse { display:none; }
 .accident details > p:not(.collapse) { margin:0 0 1.15rem; }
+main hr + p { margin:0; }
